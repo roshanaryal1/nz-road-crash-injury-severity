@@ -5,7 +5,7 @@
 Author: Roshan Aryal ([ORCID 0009-0001-4758-4977](https://orcid.org/0009-0001-4758-4977))
 Otago Polytechnic Auckland International Campus
 
-[![CI](https://github.com/roshanaryal1/cas-severity/actions/workflows/ci.yml/badge.svg)](https://github.com/roshanaryal1/cas-severity/actions/workflows/ci.yml)
+[![CI](https://github.com/roshanaryal1/nz-road-crash-injury-severity/actions/workflows/ci.yml/badge.svg)](https://github.com/roshanaryal1/nz-road-crash-injury-severity/actions/workflows/ci.yml)
 
 Reproducible pipeline for a national analysis of light condition, weather and
 injury severity in New Zealand road crashes, 2010-2024. The manuscript is under
